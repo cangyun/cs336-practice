@@ -1,0 +1,14 @@
+/data/
+/runs/
+/checkpoints/
+/outputs/
+/work/
+/.venv/
+/.env
+/.env.*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.pt
+*.pth
+*.safetensors

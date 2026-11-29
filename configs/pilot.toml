@@ -1,0 +1,27 @@
+base_config = "dense_782m.toml"
+
+[model]
+expected_parameter_count = 37_014_912
+num_layers = 4
+hidden_size = 384
+intermediate_size = 1024
+num_attention_heads = 6
+num_key_value_heads = 2
+head_dim = 64
+rotary_dim = 64
+max_sequence_length = 256
+
+[data]
+validation_tokens_per_language = 16_384
+
+[pretrain]
+milestone_tokens = 131_072
+max_tokens = 524_288
+micro_batch_size = 4
+gradient_accumulation_steps = 4
+activation_checkpointing = "none"
+warmup_updates = 12
+log_interval_updates = 8
+eval_interval_updates = 32
+checkpoint_interval_updates = 64
+weight_snapshot_tokens = []

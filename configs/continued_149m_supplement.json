@@ -1,0 +1,21 @@
+[
+  {
+    "id": "lccc_later_zh",
+    "language": "zh",
+    "kind": "lccc",
+    "file": "lccc-large-next.jsonl.gz",
+    "limit_tokens": 16000000,
+    "license": "MIT listed by LCCC mirror",
+    "synthetic": false,
+    "url": "https://huggingface.co/datasets/silver/lccc/resolve/5bd582fa28cd7143f2f9c852e08e23089d677c44/lccc_large.jsonl.gz",
+    "projection": "2,141,423 complete publisher rows beginning at zero-based row 4,200,000"
+  },
+  {
+    "id": "filtered_personal_narrative_zh",
+    "language": "zh",
+    "kind": "web_narrative_extended",
+    "limit_tokens": 26500000,
+    "license": "Original Chinese FineWeb-Edu provenance is recorded in the referenced web corpus",
+    "synthetic": false
+  }
+]

@@ -1,0 +1,105 @@
+[
+  {
+    "id": "crosswoz_zh",
+    "language": "zh",
+    "kind": "crosswoz",
+    "file": "crosswoz-train.zip",
+    "entry": "train.json",
+    "limit_tokens": 6500000,
+    "license": "Apache-2.0",
+    "synthetic": false,
+    "url": "https://raw.githubusercontent.com/thu-coai/CrossWOZ/df82c9fdff91b9b130f2d6b89110d3870ba6260e/data/crosswoz/train.json.zip"
+  },
+  {
+    "id": "risawoz_zh",
+    "language": "zh",
+    "kind": "risawoz",
+    "file": "risawoz.zip",
+    "entry": "source-data/all_train10000.json",
+    "limit_tokens": 8500000,
+    "license": "CC BY 4.0 dataset listing; see publisher terms",
+    "synthetic": false,
+    "url": "https://raw.githubusercontent.com/terryqj0107/RiSAWOZ/1e2d3be2b25a0540519db1664a172d85ddd62b29/RiSAWOZ-data/source-data.zip"
+  },
+  {
+    "id": "ccstories_zh",
+    "language": "zh",
+    "kind": "ccstories",
+    "file": "ccstories-train.jsonl",
+    "limit_tokens": 8500000,
+    "license": "CC BY-NC 4.0",
+    "synthetic": false,
+    "url": "https://huggingface.co/datasets/jegg/CCStories/resolve/88fa48c679d712f066ce4b36929d8be0eeb61786/train.jsonl"
+  },
+  {
+    "id": "smoltalk_everyday_zh",
+    "language": "zh",
+    "kind": "daily",
+    "file": "smol-everyday.parquet",
+    "limit_tokens": 5000000,
+    "license": "OpenCSG community license and Apache-2.0 dataset metadata",
+    "synthetic": true,
+    "url": "https://huggingface.co/datasets/opencsg/smoltalk-chinese/resolve/5edf5d0d7b06794755cf78b274a150a4efe1c9d4/everyday.parquet"
+  },
+  {
+    "id": "smoltalk_service_zh",
+    "language": "zh",
+    "kind": "service",
+    "file": "smol-role.parquet",
+    "limit_tokens": 4000000,
+    "license": "OpenCSG community license and Apache-2.0 dataset metadata",
+    "synthetic": true,
+    "url": "https://huggingface.co/datasets/opencsg/smoltalk-chinese/resolve/5edf5d0d7b06794755cf78b274a150a4efe1c9d4/role-playing.parquet"
+  },
+  {
+    "id": "smoltalk_narrative_zh",
+    "language": "zh",
+    "kind": "story",
+    "file": "smol-creative.parquet",
+    "limit_tokens": 16000000,
+    "license": "OpenCSG community license and Apache-2.0 dataset metadata",
+    "synthetic": true,
+    "url": "https://huggingface.co/datasets/opencsg/smoltalk-chinese/resolve/5edf5d0d7b06794755cf78b274a150a4efe1c9d4/creative-writing.parquet"
+  },
+  {
+    "id": "lccc_large_zh",
+    "language": "zh",
+    "kind": "lccc",
+    "file": "lccc-large-prefix.jsonl.gz",
+    "limit_tokens": 37000000,
+    "license": "MIT listed by LCCC mirror",
+    "synthetic": false,
+    "projection": "Prefix of publisher-record order, up to 4.2 million complete source lines",
+    "url": "https://huggingface.co/datasets/silver/lccc/resolve/5bd582fa28cd7143f2f9c852e08e23089d677c44/lccc_large.jsonl.gz"
+  },
+  {
+    "id": "filtered_web_narrative_zh",
+    "language": "zh",
+    "kind": "web_narrative",
+    "limit_tokens": 43000000,
+    "license": "Original Chinese FineWeb-Edu provenance is recorded in the referenced web corpus",
+    "synthetic": false
+  },
+  {
+    "id": "multiwoz_en",
+    "language": "en",
+    "kind": "multiwoz",
+    "file": "multiwoz21.zip",
+    "entry": "data/dialogues.json",
+    "limit_tokens": 5500000,
+    "license": "Apache-2.0",
+    "synthetic": false,
+    "url": "https://huggingface.co/datasets/ConvLab/multiwoz21/resolve/5f55375edbfe0270c20bcf770751ad982c0e6614/data.zip"
+  },
+  {
+    "id": "pg19_en",
+    "language": "en",
+    "kind": "pg19",
+    "file": "pg19-train-0.parquet",
+    "limit_tokens": 27500000,
+    "min_bytes": 500,
+    "license": "PG-19 Apache-2.0 metadata with Project Gutenberg underlying works",
+    "synthetic": false,
+    "url": "https://huggingface.co/datasets/emozilla/pg19/resolve/d2f3c93e25bc848bd62bec2aa27a6bec14f4faf4/data/train-00000-of-00023-5263dc4323e881d2.parquet"
+  }
+]

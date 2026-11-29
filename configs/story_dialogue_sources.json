@@ -1,0 +1,199 @@
+[
+  {
+    "id": "tiny_zh",
+    "language": "zh",
+    "genre": "story",
+    "synthetic": true,
+    "license": "MIT on Chinese mirror; original TinyStories CDLA-Sharing-1.0",
+    "validation_policy": "Canonical text hash modulo 100 equals zero",
+    "files": {
+      "train": [
+        "tinyzh.parquet"
+      ],
+      "validation": [
+        "tinyzh.parquet"
+      ]
+    },
+    "urls": {
+      "tinyzh.parquet": "https://huggingface.co/datasets/RobinChen2001/TinyStories-Zh-2M/resolve/7601b862e5b2fbf60e83d7b27b8bd8017f105e70/data/train-00000-of-00003.parquet"
+    },
+    "train_tokens_limit": 64000000,
+    "validation_tokens_limit": 300000
+  },
+  {
+    "id": "lccc_zh",
+    "language": "zh",
+    "genre": "dialogue",
+    "synthetic": false,
+    "license": "MIT listed by LCCC mirror",
+    "validation_policy": "Official LCCC-base validation",
+    "files": {
+      "train": [
+        "lccc-train.jsonl.gz"
+      ],
+      "validation": [
+        "lccc-valid.jsonl.gz"
+      ]
+    },
+    "urls": {
+      "lccc-train.jsonl.gz": "https://huggingface.co/datasets/silver/lccc/resolve/5bd582fa28cd7143f2f9c852e08e23089d677c44/lccc_base_train.jsonl.gz",
+      "lccc-valid.jsonl.gz": "https://huggingface.co/datasets/silver/lccc/resolve/5bd582fa28cd7143f2f9c852e08e23089d677c44/lccc_base_valid.jsonl.gz"
+    },
+    "train_tokens_limit": 50000000,
+    "validation_tokens_limit": 260000
+  },
+  {
+    "id": "natural_zh",
+    "language": "zh",
+    "genre": "dialogue",
+    "synthetic": false,
+    "license": "Tencent NaturalConv personal non-commercial research terms",
+    "validation_policy": "Document-ID hash modulo 10 equals zero",
+    "files": {
+      "train": [
+        "natural.json"
+      ],
+      "validation": [
+        "natural.json"
+      ]
+    },
+    "urls": {
+      "natural.json": "https://huggingface.co/datasets/xywang1/NaturalConv/resolve/adb38574e8014ada1d8404247167582e76b22d05/dialog_release.json"
+    },
+    "train_tokens_limit": 5000000,
+    "validation_tokens_limit": 180000
+  },
+  {
+    "id": "simple_en",
+    "language": "en",
+    "genre": "story",
+    "synthetic": true,
+    "license": "MIT",
+    "validation_policy": "Publisher's test split reserved; all its generation IDs excluded from training",
+    "files": {
+      "train": [
+        "simple-train.parquet",
+        "simple-train-2.parquet"
+      ],
+      "validation": [
+        "simple-test.parquet"
+      ]
+    },
+    "urls": {
+      "simple-train.parquet": "https://huggingface.co/datasets/SimpleStories/SimpleStories/resolve/e63b8adc3b1a1bdc7cac5b500d150b71346b0628/data/train-00000-of-00007.parquet",
+      "simple-train-2.parquet": "https://huggingface.co/datasets/SimpleStories/SimpleStories/resolve/e63b8adc3b1a1bdc7cac5b500d150b71346b0628/data/train-00001-of-00007.parquet",
+      "simple-test.parquet": "https://huggingface.co/datasets/SimpleStories/SimpleStories/resolve/e63b8adc3b1a1bdc7cac5b500d150b71346b0628/data/test-00000-of-00001.parquet"
+    },
+    "train_tokens_limit": 70000000,
+    "validation_tokens_limit": 300000
+  },
+  {
+    "id": "daily_en",
+    "language": "en",
+    "genre": "dialogue",
+    "synthetic": false,
+    "license": "CC BY-NC-SA 4.0",
+    "validation_policy": "Publisher validation",
+    "files": {
+      "train": [
+        "daily-train.zip"
+      ],
+      "validation": [
+        "daily-valid.zip"
+      ]
+    },
+    "urls": {
+      "daily-train.zip": "https://huggingface.co/datasets/roskoN/dailydialog/resolve/5214b2a66405abf87fd229e5c1007985501ffe3e/train.zip",
+      "daily-valid.zip": "https://huggingface.co/datasets/roskoN/dailydialog/resolve/5214b2a66405abf87fd229e5c1007985501ffe3e/validation.zip"
+    },
+    "train_tokens_limit": 3000000,
+    "validation_tokens_limit": 120000
+  },
+  {
+    "id": "bst_en",
+    "language": "en",
+    "genre": "dialogue",
+    "synthetic": false,
+    "license": "CC BY 4.0",
+    "validation_policy": "Publisher validation",
+    "files": {
+      "train": [
+        "bst.tgz"
+      ],
+      "validation": [
+        "bst.tgz"
+      ]
+    },
+    "urls": {
+      "bst.tgz": "https://parl.ai/downloads/blended_skill_talk/blended_skill_talk.tar.gz"
+    },
+    "train_tokens_limit": 3000000,
+    "validation_tokens_limit": 100000
+  },
+  {
+    "id": "empathy_en",
+    "language": "en",
+    "genre": "dialogue",
+    "synthetic": false,
+    "license": "CC BY-NC 4.0",
+    "validation_policy": "Publisher validation",
+    "files": {
+      "train": [
+        "empathy.tgz"
+      ],
+      "validation": [
+        "empathy.tgz"
+      ]
+    },
+    "urls": {
+      "empathy.tgz": "https://parl.ai/downloads/empatheticdialogues/empatheticdialogues.tar.gz"
+    },
+    "train_tokens_limit": 4000000,
+    "validation_tokens_limit": 140000
+  },
+  {
+    "id": "topical_en",
+    "language": "en",
+    "genre": "dialogue",
+    "synthetic": false,
+    "license": "CDLA-Sharing-1.0",
+    "validation_policy": "Publisher frequent-topic validation; associated article URLs excluded from training",
+    "files": {
+      "train": [
+        "topical-train.json"
+      ],
+      "validation": [
+        "topical-valid.json"
+      ]
+    },
+    "urls": {
+      "topical-train.json": "https://raw.githubusercontent.com/alexa/Topical-Chat/7c939229cbcf6f55f6977b341a5a2f2fe982d53f/conversations/train.json",
+      "topical-valid.json": "https://raw.githubusercontent.com/alexa/Topical-Chat/7c939229cbcf6f55f6977b341a5a2f2fe982d53f/conversations/valid_freq.json"
+    },
+    "train_tokens_limit": 9000000,
+    "validation_tokens_limit": 180000
+  },
+  {
+    "id": "soda_en",
+    "language": "en",
+    "genre": "dialogue",
+    "synthetic": true,
+    "license": "CC BY 4.0",
+    "validation_policy": "Publisher validation",
+    "train_projection": "Take the first 200000 rows in publisher file order; keep the dialogue and speakers columns",
+    "files": {
+      "train": [
+        "soda-train-dialogues-200000.parquet"
+      ],
+      "validation": [
+        "soda-valid.parquet"
+      ]
+    },
+    "urls": {
+      "soda-train-dialogues-200000.parquet": "https://huggingface.co/datasets/allenai/soda/resolve/fdc848ab0183208ea7808206c91c724414d0a071/train.parquet",
+      "soda-valid.parquet": "https://huggingface.co/datasets/allenai/soda/resolve/fdc848ab0183208ea7808206c91c724414d0a071/valid.parquet"
+    },
+    "train_tokens_limit": 24000000,
+    "validation_tokens_limit": 200000
+  }
+]

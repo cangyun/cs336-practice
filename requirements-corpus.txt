@@ -1,0 +1,3 @@
+-r requirements-tokenizer.txt
+numpy==1.26.4
+pyahocorasick==2.2.0

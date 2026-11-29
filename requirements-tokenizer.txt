@@ -1,0 +1,4 @@
+pyarrow==19.0.0
+regex==2024.11.6
+requests==2.32.3
+tokenizers==0.21.0

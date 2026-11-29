@@ -1,0 +1,9 @@
+base_config = "dense_149m.toml"
+
+[pretrain]
+milestone_tokens = 98_238_464
+max_tokens = 98_238_464
+peak_learning_rate = 1e-4
+min_learning_rate = 2e-5
+warmup_updates = 96
+weight_snapshot_tokens = [50_000_000, 98_238_464]

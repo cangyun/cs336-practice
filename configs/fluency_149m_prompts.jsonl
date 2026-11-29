@@ -1,0 +1,27 @@
+{"id":"zh-story-01","language":"zh","task":"story","prompt":"纪川下楼取快递，才发现那把借来的蓝伞还挂在邻居门上。他敲了两下门，里面传来","check":"取快递和还伞的情节连贯，蓝伞的归属一致"}
+{"id":"zh-story-02","language":"zh","task":"story","prompt":"奶奶给简禾寄来一封信，里面夹着一张旧车票。简禾把车票翻过来，看见背面写着","check":"续写信件和车票线索，人物不乱"}
+{"id":"zh-story-03","language":"zh","task":"story","prompt":"楼道里突然停电。谢宁摸黑走到四楼，听到一个小孩子在喊妈妈。他先","check":"保持停电与四楼场景，动作和因果连贯"}
+{"id":"zh-story-04","language":"zh","task":"story","prompt":"陶栀到河边找弟弟。弟弟说纸船已经漂到了桥下，陶栀顺着他指的方向望过去，","check":"保持纸船和两人关系，叙述不漂移"}
+{"id":"zh-story-05","language":"zh","task":"story","prompt":"温澍把第一盆薄荷种死了。第二年春天，他换了一个花盆，还在窗边贴了张纸条，上面写着","check":"事件前后衔接且语言自然"}
+{"id":"zh-story-06","language":"zh","task":"story","prompt":"任乔刚走到车站，便听到广播说末班车提前开走了。她看了一眼手机，只剩百分之三的电。","check":"人物反应承接误车和手机电量两条线索"}
+{"id":"zh-dialogue-01","language":"zh","task":"dialogue","prompt":"甲：今天把钥匙落办公室了，在楼下等我五分钟行吗？\n乙：我就在门口，你慢慢来。\n甲：电梯坏了，我得走楼梯。你要不先到旁边便利店等？\n乙：","check":"回应去便利店等待的建议"}
+{"id":"zh-dialogue-02","language":"zh","task":"dialogue","prompt":"甲：你留的苹果我没吃，带给你弟弟了。\n乙：谢谢，他昨天正好说想吃。\n甲：他今天放学还去图书馆吗？\n乙：","check":"回应弟弟放学后的去向，不混淆苹果的接收者"}
+{"id":"zh-dialogue-03","language":"zh","task":"dialogue","prompt":"甲：星期天要下雨，野餐改到下周六怎么样？\n乙：可以。我把野餐垫收回家。\n甲：那你能帮我也跟于姐说一声吗？\n乙：","check":"回应转告于姐，日期一致"}
+{"id":"zh-dialogue-04","language":"zh","task":"dialogue","prompt":"甲：这件外套你穿着冷吗？\n乙：有点薄，风从袖口往里钻。\n甲：后座还有一件，你要不要换上？\n乙：","check":"回应换外套的提议"}
+{"id":"zh-dialogue-05","language":"zh","task":"dialogue","prompt":"甲：这家店只有楼上有空座。\n乙：我带着婴儿车，不方便走楼梯。\n甲：隔壁有平层的，要不我们过去看看？\n乙：","check":"回应去隔壁看座位，不丢失婴儿车约束"}
+{"id":"zh-dialogue-06","language":"zh","task":"dialogue","prompt":"甲：我想把这张照片洗两份，寄一份给外公。\n乙：另一份还放在你的相册里吗？\n甲：我留给妹妹，顺便寄给她。\n乙：","check":"回应两份照片的分配，不把妹妹换成别人"}
+{"id":"zh-context-01","language":"zh","task":"context","prompt":"白色帆布袋是方姨的，里面装着三本书；灰色袋子是我的，里面是雨鞋。下车时我只拿了自己的袋子。回家后我打开袋子，里面是","check":"雨鞋；不把书归给我"}
+{"id":"zh-context-02","language":"zh","task":"context","prompt":"孟圆周二上午去看牙，周四下午才去修自行车。原定周四和同事吃午饭，后来改到了周三。她在日历上把聚餐挪到了","check":"周三"}
+{"id":"zh-context-03","language":"zh","task":"context","prompt":"陈师傅说把绿色的花盆搬去阳台，红色的先留在门口。小雨照做了。等妈妈回来，门口剩下的是","check":"红色花盆"}
+{"id":"zh-context-04","language":"zh","task":"context","prompt":"童晴的车是下午五点发车，她姐姐那趟晚一小时。车站广播先念的是童晴的班次，所以童晴先起身，把","check":"发车先后和两人身份一致"}
+{"id":"zh-context-05","language":"zh","task":"context","prompt":"桌上原有四个橘子，文静拿走两个。后来她又放回一个。弟弟想吃一个，他指着桌子说：现在桌上还有","check":"三个橘子"}
+{"id":"zh-context-06","language":"zh","task":"context","prompt":"工牌是陆行的，纸杯是林师傅的。走之前林师傅忘了拿自己的东西，陆行帮他把","check":"纸杯，不把工牌交给林师傅"}
+{"id":"en-story-01","language":"en","task":"story","prompt":"Mira set the cracked blue bowl on the windowsill. She had meant to throw it away, but when the first sparrow landed beside it,","check":"Continue the bowl and sparrow scene coherently."}
+{"id":"en-story-02","language":"en","task":"story","prompt":"Nico found a handwritten map beneath the loose board, right where his aunt had told him to look. The path on it led to","check":"Keep the map and aunt consistent and continue the scene."}
+{"id":"en-story-03","language":"en","task":"story","prompt":"Rosa packed two sandwiches before leaving for the station. When the lights on the platform went out, a boy beside her whispered,","check":"Continue the station scene plausibly."}
+{"id":"en-dialogue-01","language":"en","task":"dialogue","prompt":"A: Did you bring the white charger?\nB: No, but I brought the black one.\nA: Could I borrow it until the meeting ends?\nB:","check":"Respond to the request to borrow the black charger."}
+{"id":"en-dialogue-02","language":"en","task":"dialogue","prompt":"A: The bakery closes in ten minutes.\nB: I thought it stayed open until six.\nA: Want me to collect the cake while you park?\nB:","check":"Respond to the offer, keeping the bakery context."}
+{"id":"en-dialogue-03","language":"en","task":"dialogue","prompt":"A: I missed what you said about Thursday.\nB: I moved the practice to Friday morning.\nA: Should I tell Dana too?\nB:","check":"Respond about telling Dana, preserving Friday morning."}
+{"id":"en-context-01","language":"en","task":"context","prompt":"The wool scarf belonged to Nora, and the cotton cap belonged to Fin. Nora already had her scarf when she left. Fin came back later to collect his","check":"Cotton cap."}
+{"id":"en-context-02","language":"en","task":"context","prompt":"Omar ordered soup and bread. Tess ordered only bread. When the waitress placed the bowl on the table, Omar slid it toward","check":"Keep soup associated with Omar; accept a plausible transfer if explicitly explained."}
+{"id":"en-context-03","language":"en","task":"context","prompt":"The red bus goes to Lake Street. The green bus goes to the library. Eva was returning books, so she chose the","check":"Green bus."}

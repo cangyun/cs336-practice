@@ -1,0 +1,8 @@
+* text=auto
+*.md text eol=lf
+*.toml text eol=lf
+*.py text eol=lf
+/tokenizer/tokenizer.json -text
+/tokenizer/vocab.json -text
+/tokenizer/merges.txt -text
+/tokenizer/manifest.json text eol=lf

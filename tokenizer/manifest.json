@@ -1,0 +1,132 @@
+{
+  "seed": 42,
+  "source_manifest_sha256": "b517de64f0bc8a87579f2b4528d2bc422896b73ce765e545780d48ff3225c6c0",
+  "source_packed_corpus": "corpus-story-dialogue-v1",
+  "source_split_policy": "Train and validation come from the respective verified corpus splits",
+  "target_training_utf8_bytes": 134217728,
+  "algorithm": "byte-level BPE",
+  "tokenizers_version": "0.21.0",
+  "pretokenizer_pattern": " ?\\p{Han}{1,8}| ?[\\p{Latin}\\p{M}]+(?:['’][\\p{Latin}\\p{M}]+)?|\\p{Nd}{1,3}|(?:\\r\\n|[\\r\\n])+|[^\\S\\r\\n]+|[^\\p{L}\\p{M}\\p{Nd}\\s]+|.",
+  "source_corpus": [
+    {
+      "language": "zh",
+      "train": {
+        "documents": 317858,
+        "utf8_bytes": 100664404,
+        "cafe_keyword_documents": 933,
+        "file_sha256": "5f7c21d89bf5eecf321e61ab682c5f3f65608bd59c9662c0be365494b6b65070",
+        "by_genre": {
+          "story": {
+            "documents": 67508,
+            "utf8_bytes": 50332633,
+            "cafe_keyword_documents": 179
+          },
+          "dialogue": {
+            "documents": 250350,
+            "utf8_bytes": 50331771,
+            "cafe_keyword_documents": 754
+          }
+        }
+      },
+      "validation": {
+        "documents": 512,
+        "utf8_bytes": 275327,
+        "cafe_keyword_documents": 1,
+        "file_sha256": "6a808d7e75b4fc42be2e0ad8177b490e235d797c91bf1dd2eead803b11e2ecea",
+        "by_genre": {
+          "story": {
+            "documents": 256,
+            "utf8_bytes": 198483,
+            "cafe_keyword_documents": 1
+          },
+          "dialogue": {
+            "documents": 256,
+            "utf8_bytes": 76844,
+            "cafe_keyword_documents": 0
+          }
+        }
+      }
+    },
+    {
+      "language": "en",
+      "train": {
+        "documents": 37396,
+        "utf8_bytes": 33555049,
+        "cafe_keyword_documents": 418,
+        "file_sha256": "1feb5518d65b2b71666c2282e4c203c9a0097822d9199fcbdcd183a5cf0dc9b8",
+        "by_genre": {
+          "story": {
+            "documents": 13550,
+            "utf8_bytes": 16777703,
+            "cafe_keyword_documents": 115
+          },
+          "dialogue": {
+            "documents": 23846,
+            "utf8_bytes": 16777346,
+            "cafe_keyword_documents": 303
+          }
+        }
+      },
+      "validation": {
+        "documents": 512,
+        "utf8_bytes": 461157,
+        "cafe_keyword_documents": 4,
+        "file_sha256": "4265d19dd8294effe9d2651ef739cfec1c1f19a3fddef06f066a4cd492663ec9",
+        "by_genre": {
+          "story": {
+            "documents": 256,
+            "utf8_bytes": 301022,
+            "cafe_keyword_documents": 2
+          },
+          "dialogue": {
+            "documents": 256,
+            "utf8_bytes": 160135,
+            "cafe_keyword_documents": 2
+          }
+        }
+      }
+    }
+  ],
+  "normalizer": null,
+  "vocab_sizes": [
+    {
+      "vocab_size": 49152,
+      "roundtrip_examples": 11,
+      "languages": {
+        "zh": {
+          "utf8_bytes": 275327,
+          "unicode_characters": 93691,
+          "documents": 512,
+          "tokens": 49451,
+          "bytes_per_token": 5.567673050089988,
+          "unicode_characters_per_token": 1.894622960101919,
+          "tokens_per_document_p50": 86.5,
+          "tokens_per_document_p95": 261,
+          "invalid_roundtrips": 0,
+          "unexpected_control_ids": 0
+        },
+        "en": {
+          "utf8_bytes": 461157,
+          "unicode_characters": 461029,
+          "documents": 512,
+          "tokens": 112345,
+          "bytes_per_token": 4.104828875339356,
+          "unicode_characters_per_token": 4.10368952779385,
+          "tokens_per_document_p50": 174.0,
+          "tokens_per_document_p95": 523,
+          "invalid_roundtrips": 0,
+          "unexpected_control_ids": 0
+        }
+      },
+      "tied_embedding_parameters": 37748736,
+      "full_model_parameters_if_used": 149253888
+    }
+  ],
+  "selected_vocab_size": 49152,
+  "training_seconds": 103.782,
+  "artifacts_sha256": {
+    "tokenizer.json": "d3df67dff08382cab06f044aee548235e6254d13594f85e4006e6a37e5bdd0ac",
+    "vocab.json": "4c60fca74d4b34a3083cd5d39d957085f69ca76fd8920ba467990447ac3cbe2d",
+    "merges.txt": "120fc6a7ba70a8fab49d6ae589d8ffde055382790b8d0617561cf24509566355"
+  }
+}
